@@ -2,5 +2,5 @@ Welcome to the record press wiki!
 
 # Record Press Design Documents 
 
-* MVP list 
+* [MVP List](https://github.com/justinchore/bandcamp_clone/wiki/mvp-list)
 * Schema 
