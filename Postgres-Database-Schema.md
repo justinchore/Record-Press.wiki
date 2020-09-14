@@ -17,7 +17,7 @@
 * index on email, unique: true 
 * index on session_token, unique: true 
 
-##fans
+## fans
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -35,7 +35,7 @@
 * index on session_token, unique: true 
 * artist_acc_id reference artists
 
-##tracks
+## tracks
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -59,7 +59,7 @@
 * artist_id references artists
 * index on title
 
-##albums 
+## albums 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
@@ -78,7 +78,7 @@
 * artist_id references artists
 * index on title
 
-##wishlist 
+## wishlist 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
