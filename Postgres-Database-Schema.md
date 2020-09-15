@@ -62,7 +62,7 @@
 | id          | integer   | not null, primary key |
 | owner_id    | integer   | not null, unique      |
 
-##genres
+## genres
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
