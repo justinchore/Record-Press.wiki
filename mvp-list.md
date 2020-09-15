@@ -12,19 +12,13 @@ Record Press, a Bandcamp clone, is an application that allow artists to publicly
 
 ## 3. Artist page
    * Artist banner 
-   * Most current release name, song player, option to download, track list of parent album/release, release info, release artwork, other 
-       releases 
+   * Most current release name, song player, option to download, track list of parent album/release, release info, release artwork, other releases 
    * Dashboard: 
-     * Activity, Plays, Sales
+     * Activity, Plays, Sales(BONUS)
    * +Add:  
      * Option for album or track 
-   * Stats
+   * Stats(BONUS)
      * Shows plays, sales, map, in a graph form -> complete, partial, skip 
-
-## 4. Fan Page
-   * Profile picture, option for custom banner
-   * Collection:
-     * Shows release artwork, title, artist, favorite track, "appears in # other collections", each selection plays random song from release
 
 ## 5. Song Player 
    * Any user can play songs 
@@ -45,6 +39,12 @@ Record Press, a Bandcamp clone, is an application that allow artists to publicly
 ## 7. Upload/Download Songs 
    * User must be logged into a fan account to download songs 
    * User must be logged into an artist account to upload songs
+
+## 7. Fan Page(Bonus) 
+   * Profile picture, option for custom banner
+   * Collection:
+     * Shows release artwork, title, artist, favorite track, "appears in # other collections", each selection plays random song from release
+
 
 ## 8. Purchase (BONUS) 
    * Fans are allowed to purchase works from artists 
