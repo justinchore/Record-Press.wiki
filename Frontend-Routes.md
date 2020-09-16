@@ -15,7 +15,7 @@ The following routes, defined in `App` will render component under `NavBar`
 * `/artist/:artistId/release`
    * `ArtistBar` (+add) 
    * `ReleaseShow` 
-* `/artist/:artistId/dashboard 
+* `/artist/:artistId/dashboard`
    * `ArtistBar` (+add) 
    * `ActivityPage`? (Bonus) 
 * `/artist/:artistId/new_album`
