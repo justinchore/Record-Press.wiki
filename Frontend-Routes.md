@@ -18,11 +18,11 @@ The following routes, defined in `App` will render component under `NavBar`
 * `/artist/:artistId/dashboard 
    * `ArtistBar` (+add) 
    * `ActivityPage`? (Bonus) 
-* `/artist/:artistId/new_album 
+* `/artist/:artistId/new_album`
    * `ArtistBar`
    * `AlbumForm`
    * `TrackForm`
-* `/artist/:artistId/new_track
+* `/artist/:artistId/new_track`
    * `ArtistBar`
    * `TrackForm`
 * `/search/genre_name` 
