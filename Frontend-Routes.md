@@ -23,7 +23,7 @@ The following routes, defined in `App` will render component under `NavBar`
    * `AlbumForm`
    * `TrackForm`
 * `/artist/:artistId/new_track
-   * `ArtistBat`
+   * `ArtistBar`
    * `TrackForm`
 * `/search/genre_name` 
    * `ArtistIndex`
