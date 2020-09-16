@@ -12,7 +12,7 @@ The following routes, defined in `App` will render component under `NavBar`
    * `SessionFormNew`
 * `/login`
    * `SessionForm`
-* `/artist/:artistId/releases 
+* `/artist/:artistId/release`
    * `ArtistBar` (+add) 
    * `ReleaseShow` 
 * `/artist/:artistId/dashboard 
