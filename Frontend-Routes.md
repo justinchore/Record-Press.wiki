@@ -22,7 +22,7 @@ The following routes, defined in `App` will render component under `NavBar`
       * `GenreBanner` (Genre Name, Design, Info) 
       * `GenreHighlights`(Don't know about this yet) 
       * `GenreReleases`(Shows releases in the Genre) 
-      * `FooterMusicPlayer
+      * `FooterMusicPlayer`
 
 * `/artists/:artistId/albums/:albumsId`
    * `ReleasePage`
