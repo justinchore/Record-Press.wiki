@@ -49,13 +49,13 @@ The following routes, defined in `App` will render component under `NavBar`
    * `DownloadPage`
       * `SearchNavBar`(Top bar)
       * `ArtistBanner`
-      * `DownloadDetails'(Artwork of release, Title and Artist, Formats) 
+      * `DownloadDetails`(Artwork of release, Title and Artist, Formats) 
 
 * `/artists/:artistId/tracks/:trackId/download`
    * `DownloadPage`
       * `SearchNavBar`(Top bar)
       * `ArtistBanner`
-      * `DownloadDetails'(Artwork of release, Title and Artist, Formats) 
+      * `DownloadDetails`(Artwork of release, Title and Artist, Formats) 
 
 * `/login` 
    * `LoginForm`
