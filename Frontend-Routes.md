@@ -67,7 +67,7 @@ The following routes, defined in `App` will render component under `NavBar`
    * `AristSignupForm`
    * `MainFooter`
 
-* `/signup/artist/welcome`
+* `/signup/artist/welcome` (RENDERS AFTER `ArtistForm` is SUBMITTED) 
    * `ArtistWelcomeForm` (Genre and Location)   
 
 * `/artist/artistId/dashboard`
