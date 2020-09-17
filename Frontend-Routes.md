@@ -14,7 +14,7 @@ The following routes, defined in `App` will render component under `NavBar`
         * `ReleasesIndex`(Shows the releases, each one is a player -> when clicked, `SingPlayer` changes)
         * `SinglePlayer`(Contains bigger artwork, additional Information) 
         * `IndexNav`(1, 2, 3, 4, 5, ....) 
-      * MainFooter
+      * `MainFooter`
 
 * `/genres/:genreId`
    * `GenreShow`
